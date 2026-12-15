@@ -1,0 +1,42 @@
+Part A: Knowledge Summary
+A1. Key Concepts
+Concept	Definition (In your own words)	Example
+PHP	PHP is a server-side scripting language used to create dynamic websites.	Creating a login system or displaying user information.
+echo	echo is a PHP language construct used to display text or variables on a webpage.	"echo ""Hello World!"";"
+Server-side	Server-side refers to operations performed on a web server before the result is sent to the user's browser.	PHP processes login information on the server.
+
+A2. Multiple Choice Questions
+1. What does PHP stand for?
+B. PHP: Hypertext Preprocessor
+2. What is the correct PHP opening tag?
+B. <?php
+3. PHP statements end with?
+C. Semicolon (;)
+
+A3. Essay Questions
+1. Explain the process from when user enters URL until webpage displays?
+Answer:
+When a user enters a URL, the browser sends an HTTP request to the web server. The server receives the request and processes it. If the page contains PHP code, the PHP interpreter executes the code and generates HTML output. The server then sends the HTML response back to the browser, which displays the webpage to the user.
+
+2. Why should we use echo instead of print?
+Answer:
+echo is generally preferred because it can output multiple strings and does not return a value, making it slightly faster than print. However, both can be used to display output in PHP.
+
+
+Part B: Theory Exercises
+Exercise 1: Fix code errors
+Đề bài:
+<?php
+echo "Hello World"
+echo "Welcome to PHP!";
+print "This is", "PHP";
+?>
+Corrected code:
+<?php
+echo "Hello World";
+echo "Welcome to PHP!";
+echo "This is PHP";
+?>
+
+Part C: Practical Exercises
+In file: myinfo.php
