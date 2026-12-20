@@ -1,1 +1,1 @@
-https://studio.youtube.com/playlist/PLRKHJDebNff8/videos
+https://youtube.com/playlist?list=PLRKHJDebNff8&si=CL5UwsO1pryknltT

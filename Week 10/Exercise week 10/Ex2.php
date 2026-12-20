@@ -1,6 +1,6 @@
 
 <?php
-require_once "db.php";
+require_once __DIR__ . "/Ex1/db.php";
 
 // 1. Set records per page
 $limit = 10;

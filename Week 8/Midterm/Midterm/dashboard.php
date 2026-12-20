@@ -1,6 +1,6 @@
 <?php
 // Include the database connection file
-require_once 'db.php';
+require_once __DIR__ . '/db.php';
 
 // Function to safely display data and prevent XSS attacks
 function e($value) {
@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $error = 'Please fill in all required fields.';
 
         // Validate type code format: letters, numbers, underscores and hyphens
-        elseif (!preg_match('/^[A-Z0-9_-]{1,20}$/', $typeCode)) {
+        } elseif (!preg_match('/^[A-Z0-9_-]{1,20}$/', $typeCode)) {
             $error = 'Type code must contain only letters, numbers, underscores or hyphens (maximum 20 characters).';
 
         // Check that estimated days is a positive integer

@@ -178,7 +178,7 @@ class ProductController {
 }
 
 // RUN APPLICATION
-$model = new ProductModel($conn);
+$model = new ProductModel($pdo);
 $controller = new ProductController($model);
 $controller->handleRequest();
 ?>
