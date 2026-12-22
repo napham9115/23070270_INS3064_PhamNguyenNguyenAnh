@@ -29,9 +29,9 @@ final class UserModel extends Model
     public function findByUsernameOrEmail(string $value): ?array
     {
         $statement = $this->db->prepare(
-            'SELECT * FROM users WHERE username = :value OR email = :value LIMIT 1'
+            'SELECT * FROM users WHERE username = :username OR email = :email LIMIT 1'
         );
-        $statement->execute(['value' => $value]);
+        $statement->execute(['username' => $value, 'email' => $value]);
         $result = $statement->fetch();
         return $result ?: null;
     }
