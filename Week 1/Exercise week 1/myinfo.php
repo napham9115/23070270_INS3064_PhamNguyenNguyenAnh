@@ -1,7 +1,7 @@
 
 <?php
 $fullName = "Pham Nguyen Nguyen Anh";
-$dateOfBirth = "09/111/2005";
+$dateOfBirth = "09/11/2005";
 $hometown = "Hanoi, Vietnam";
 $hobbies = "Listening to music, Drawing, Playing Games";
 
